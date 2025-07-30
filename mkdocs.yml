@@ -72,7 +72,7 @@ plugins:
   - tags
   - search
   - git-committers:
-      repository: ChrisChoke/cs-blog.git
+      repository: ChrisChoke/cs-blog
       branch: main
   - git-revision-date-localized:
       enable_creation_date: true
